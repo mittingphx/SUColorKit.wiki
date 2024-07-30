@@ -23,7 +23,7 @@ Scott's Utility Color Kit is available in the following forms:
 * <a href="https://github.com/mittingphx/SUColorKit/" target="_blank">Download Source Code</a>
 * <a href="https://github.com/users/mittingphx/projects/1" target="_blank">Report Bugs</a>
 
-##C redits
+## Credits
 * Pantone&reg; colors are from <a href="https://github.com/Margaret2/pantone-colors">Pantone Color Palette</a> by Margaret
 * Web colors are from <a href="https://www.w3schools.com/colors/colors_names.asp">w3schools.com</a>
 * Classic computer and console colors are from <a href="https://wikipedia.org/">wikipedia.org</a>
