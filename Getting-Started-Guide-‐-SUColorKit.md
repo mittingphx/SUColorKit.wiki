@@ -103,6 +103,10 @@ to common functions in the app, e.g. Upload Files is available from this menu.
     At the bottom is a dropdown where you can choose which photo to use as an overlay image
     over the selected color.  You can upload your own images into the Overlay Images folder.
 
+### Staff Links
+
+More details can be found on the corporate slab page at https://scottmitting.slab.com/posts/scotts-utility-color-kit-rvb1c539
+
 ## Documentation History
 
 * Originally created on July 14, 2024.
